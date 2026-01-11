@@ -1,0 +1,12 @@
+[project]
+name = "chatter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "msgspec>=0.20.0",
+    "textual>=7.1.0",
+    "typer>=0.21.1",
+    "zeroconf>=0.148.0",
+]
