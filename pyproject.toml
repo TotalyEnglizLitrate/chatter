@@ -8,6 +8,7 @@ dependencies = [
     "msgspec>=0.20.0",
     "textual>=7.1.0",
     "typer>=0.21.1",
+    "websockets>=16.0",
     "zeroconf>=0.148.0",
 ]
 
